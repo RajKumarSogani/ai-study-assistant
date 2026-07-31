@@ -1,0 +1,7 @@
+# streamlit
+# pypdf==3.17.4
+# openai
+# python-dotenv
+streamlit
+pypdf==3.17.4
+ollama
